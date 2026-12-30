@@ -17,20 +17,6 @@ Extract the ZIP and install the `born-this-time` skill folder in your supported 
 ## Needs
 Python 3.10-3.13, internet for the first setup (about 340 MB voice model plus packages), a few GB of free memory. ffmpeg is installed automatically.
 
-## Example videos
-
-### Bhopal Gas Tragedy
-
-An example of the earlier prototype.
-
-[Watch Bhopal Gas Tragedy Video](videos/bhopal_born_this_time.mp4)
-
-### Goiânia Accident
-
-An example created using the current skill.
-
-[Watch Goiânia Accident Video](videos/goiania-accident.mp4)
-
 ## Source code
 
 The extracted skill source, scripts, references, assets and example story are available in the [born-this-time](born-this-time/) directory.
