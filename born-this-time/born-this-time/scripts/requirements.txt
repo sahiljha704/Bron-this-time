@@ -1,9 +1,0 @@
-numpy>=1.26
-opencv-python-headless>=4.9
-pillow>=10.0
-resvg_py>=0.2
-scipy>=1.11
-soundfile>=0.12
-imageio-ffmpeg>=0.5
-kokoro-onnx>=0.4.9
-geonamescache>=2.0

@@ -1,7 +1,0 @@
-.venv/
-__pycache__/
-build/
-output/
-stories/
-preview_*.jpg
-frame_*.png
