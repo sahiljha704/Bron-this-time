@@ -1,32 +1,22 @@
 ﻿# Born This Time
 
-An AI agent skill for creating narrated, illustrated 2D animated vertical videos about real incidents from a single sentence.
+An AI skill for creating narrated 2D animated vertical videos about real incidents.
 
-## Download the skill
+## Installation
 
-[Download Born This Time Skill ZIP](born-this-time-skill.zip)
+Click the green Code button and select Download ZIP.
 
-Extract the ZIP and install the `born-this-time` skill folder in your supported AI agent.
+Upload the downloaded ZIP to your AI agent as a standalone skill.
 
-## Use it
-1. Unzip.
-2. **Claude Code:** move the `born-this-time` folder to `~/.claude/skills/`, then ask: *create a video on the Chernobyl disaster*.
-3. **Codex, Antigravity, Cursor or any other agent** that can run terminal commands: put the folder in your project and say:
-   *Read born-this-time/SKILL.md and create a video on the Chernobyl disaster.*
+## Skill files
 
-## Needs
-Python 3.10-3.13, internet for the first setup (about 340 MB voice model plus packages), a few GB of free memory. ffmpeg is installed automatically.
+- SKILL.md - Main instructions
+- scripts/ - Video generation scripts
+- assets/ - Visual assets and fonts
+- references/ - Supporting documentation
+- examples/ - Example stories
 
-## Source code
+## Example videos
 
-The extracted skill source, scripts, references, assets and example story are available in the [born-this-time](born-this-time/) directory.
-
-## Credits
-Voice: Kokoro (Apache-2.0). Fonts: Patrick Hand, Crimson Text (SIL OFL). Map: Natural Earth via world-atlas.
-
-
-## Repository structure
-
-- `born-this-time-skill.zip` - Downloadable skill package.
-- `born-this-time/` - Extracted skill source.
-- `videos/` - Example output videos.
+- [Bhopal Gas Tragedy](videos/bhopal_born_this_time.mp4)
+- [Goiania Accident](videos/goiania-accident.mp4)
